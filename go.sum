@@ -1,9 +1,9 @@
-github.com/eclipse/paho.mqtt.golang v1.5.1 h1:/VSOv3oDLlpqR2Epjn1Q7b2bSTplJIeV2ISgCl2W7nE=
-github.com/eclipse/paho.mqtt.golang v1.5.1/go.mod h1:1/yJCneuyOoCOzKSsOTUc0AJfpsItBGWvYpBLimhArU=
+github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
+github.com/eclipse/paho.mqtt.golang v1.5.2/go.mod h1:rDbBdvBJ0K2cDnnazZcu0/cu7y3bFiICNVUOUWHnOOg=
 github.com/edgexfoundry/go-mod-core-contracts/v4 v4.1.0-dev.54 h1:glkVqqBTtBD7f8RPfqtfHvMbUve3cjYONELLUVX8G8o=
 github.com/edgexfoundry/go-mod-core-contracts/v4 v4.1.0-dev.54/go.mod h1:p27om5jX9uCaIX0KcG5y+OrWITxFsaZzI942XwwqvMg=
-github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.42 h1:zmLjtJOwNYdbqdSTczQsTLPK0hCIPuUDDlWsIIsq/gA=
-github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.42/go.mod h1:BJ4DqGNtIQwz9aFCp5RgRDLEv3mLlnAP5MJoT8BvDXU=
+github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.43 h1:CykbjswsEtbpNMtbUFcQkpq/y3bXRmgg0a2+CV2k358=
+github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.43/go.mod h1:TDME/ATXptvkmDhBC0J4o9dwp+d05yx5OlKdp+BQ1Vc=
 github.com/frankban/quicktest v1.14.6 h1:7Xjx+VpznH+oBnejlPUj8oUpdxnVs4f8XU8WnHkI4W8=
 github.com/frankban/quicktest v1.14.6/go.mod h1:4ptaffx2x8+WTWXmUCuVU6aPUX1/Mz7zb5vbUoiM6w0=
 github.com/fxamacker/cbor/v2 v2.10.0 h1:HVF3T5vYwLqO81ebPirWEPNv2SMrUMD3HLnKgEr6uWE=
