@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/edgexfoundry/go-mod-core-contracts/v4 v4.1.0-dev.55
-	github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.45
+	github.com/edgexfoundry/go-mod-messaging/v4 v4.1.0-dev.46
 	github.com/mitchellh/mapstructure v1.5.0
 	github.com/spf13/cast v1.11.0
 	github.com/stretchr/testify v1.12.1
